@@ -1,0 +1,15 @@
+DE UNA LICORERÍA | PROTOTIPO MÓVIL
+
+1. Extrae el ZIP y abre la carpeta DE_UNA_VSCODE en Visual Studio Code.
+2. Abre index.html en tu navegador para probar la app. El servidor local es opcional.
+3. Edita index.html para la estructura, styles.css para el diseño y app.js para las pantallas, productos y acciones.
+4. Conserva assets/ junto a los tres archivos.
+
+El prototipo arranca en Bienvenida. Pulsa Comenzar para seguir la introducción o entra con datos ficticios.
+Para revisar todas las vistas, abre el menú de la esquina superior y pulsa «Ver las 25 pantallas».
+
+Flujo de compra de muestra:
+Inicio → Categorías → Cerveza → Corona Extra → Bolsa → Entrega → Pago → Revisión → Confirmación.
+El código DEUNA10 descuenta el 10 % del subtotal. El registro, la recuperación de contraseña y las compras son simulados.
+
+Este proyecto usa HTML, CSS y JavaScript. Para una entrega que exija Adobe XD, las mesas de trabajo deben construirse también en ese programa.

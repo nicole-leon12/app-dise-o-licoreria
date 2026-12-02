@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="DE UNA Licorería. Prototipo interactivo: descubre productos, guarda favoritos y prueba un pedido de principio a fin.">
+  <title>DE UNA — App móvil</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="mobile-app">
+  <a class="skip-link" href="#app">Saltar al contenido</a>
+  <div class="topline">LA LLAVE DE UN BUEN PLAN <span>PROTOTIPO INTERACTIVO · +18</span></div>
+  <header class="app-header">
+    <a class="brand" href="#home" aria-label="DE UNA, ir al inicio"><img class="logo" src="assets/logo-referencia.png" alt="DE UNA Licorería"></a>
+    <div class="app-header-title"><span>Tu selección, de una.</span><small>LICORERÍA · +18</small></div>
+    <div class="headActions"><a class="iconbtn" href="#notifications" aria-label="Notificaciones" data-icon="bell"></a><a class="iconbtn" href="#menu" aria-label="Abrir menú" data-icon="grid"></a></div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer><span>DE UNA LICORERÍA © 2026</span><span>Proyecto académico · Sin compras ni cobros reales · +18</span><a href="#help">Ayuda y preguntas →</a></footer>
+  <nav class="nav-mobile" aria-label="Navegación móvil">
+    <a href="#home"><span data-icon="home"></span>Inicio</a><a href="#categories"><span data-icon="grid"></span>Categorías</a><a href="#search"><span data-icon="search"></span>Buscar</a><button class="cart-trigger" data-action="drawer"><span data-icon="bag"></span>Bolsa <b id="count">0</b></button><a href="#profile"><span data-icon="user"></span>Mi cuenta</a>
+  </nav>
+  
+  <div id="overlay-root"></div>
+  <div id="announcer" class="sr-only" role="status" aria-live="polite"></div>
+  <div id="toast-root" aria-live="polite"></div>
+</body>
+</html>
